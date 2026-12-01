@@ -6,6 +6,7 @@
 <title>Lexington &amp; Central Kentucky | The Collective</title>
 <meta name="description" content="Courtney Travis's Lexington and Central Kentucky market positioning for The Collective's OpenWorks Partner application.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com/3.4.16"></script>
@@ -13,7 +14,7 @@
 tailwind.config = {
   theme: {
     extend: {
-      colors: { paper:'#FFFFFF', card:'#FFFFFF', lilac:'#F5F3FF', rule:'#E7E3F2', ink:'#241D36', muted:'#5E5873', accent:'#6651B3', teal:'#127F7C' },
+      colors: { paper:'#FFFFFF', card:'#FFFFFF', lilac:'#F5F5F5', rule:'#E6E6E6', ink:'#111111', muted:'#5F5F5F', accent:'#111111', teal:'#111111' },
       fontFamily: { serif:['Newsreader','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
       maxWidth: { page:'920px', wide:'1120px', memo:'620px' }
     }
@@ -24,8 +25,8 @@ tailwind.config = {
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{font-feature-settings:"tnum" 1}
-  :focus-visible{outline:2px solid #6651B3;outline-offset:3px;border-radius:4px}
-  nav a[aria-current="page"]{color:#6651B3;font-weight:600}
+  :focus-visible{outline:2px solid #111111;outline-offset:3px;border-radius:4px}
+  nav a[aria-current="page"]{color:#111111;font-weight:600}
   @media (prefers-reduced-motion:no-preference){
     .land{animation:land .8s cubic-bezier(.2,.8,.2,1) .15s both}
     .land-2{animation:land .8s cubic-bezier(.2,.8,.2,1) .35s both}
@@ -37,7 +38,7 @@ tailwind.config = {
 
 <header class="border-b border-rule">
   <div class="max-w-page mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 flex-wrap">
-    <a href="./" class="font-serif text-xl shrink-0">The Collective</a>
+    <a href="./" class="shrink-0 text-[1.9rem] leading-none" style="font-family:'Parisienne',cursive">The Collective</a>
     <nav aria-label="Primary" class="flex items-center gap-x-5 gap-y-1 flex-wrap text-sm font-medium text-muted order-3 w-full sm:order-none sm:w-auto">
       <a href="./" class="hover:text-ink">Home</a>
       <a class='hover:text-ink' href='/austin'>Austin</a>
@@ -45,7 +46,7 @@ tailwind.config = {
       <a href="./#work" class="hover:text-ink">Our Work</a>
       <a href="./#team" class="hover:text-ink">About Us</a>
     </nav>
-    <a href="./#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-ink transition-colors shrink-0">Meet us</a>
+    <a href="./#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-neutral-700 transition-colors shrink-0">Meet us</a>
   </div>
 </header>
 
@@ -229,7 +230,6 @@ tailwind.config = {
 
 <footer class="max-w-page mx-auto px-4 sm:px-6 py-8 border-t border-rule text-sm text-muted flex flex-wrap justify-between gap-3">
   <span>The Collective: Amelia Clay and Courtney Travis</span>
-  <a href="https://openai.com/openworks/" class="hover:text-ink">About OpenWorks</a>
 </footer>
 </body>
 </html>
