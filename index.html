@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Collective | Amelia Clay and Courtney Travis</title>
+<meta name="description" content="The Collective: Amelia Clay (Austin) and Courtney Travis (Lexington, Kentucky) give small businesses hands-on AI help, then teach them to pass it on. OpenWorks Partner application.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: { paper:'#FFFFFF', card:'#FFFFFF', lilac:'#F5F3FF', rule:'#E7E3F2', ink:'#241D36', muted:'#5E5873', accent:'#6651B3', teal:'#127F7C' },
+      fontFamily: { serif:['Newsreader','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
+      maxWidth: { page:'1120px', memo:'620px' }
+    }
+  }
+}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{font-feature-settings:"tnum" 1}
+  :focus-visible{outline:2px solid #6651B3;outline-offset:3px;border-radius:4px}
+  .scroll-shot{object-position:50% 0}
+  nav a[aria-current="page"]{color:#6651B3;font-weight:600}
+  .lead-tag{font-size:.75rem;font-weight:600;letter-spacing:.01em;color:#127F7C}
+  @media (prefers-reduced-motion:no-preference){
+    .face-a{animation:fromLeft .7s cubic-bezier(.2,.8,.2,1) both}
+    .face-b{animation:fromRight .7s cubic-bezier(.2,.8,.2,1) both}
+    .faces{animation:hug .45s ease-out .7s both}
+    .land{animation:land .8s cubic-bezier(.2,.8,.2,1) .55s both}
+    .land-2{animation:land .8s cubic-bezier(.2,.8,.2,1) .75s both}
+    @keyframes fromLeft{from{transform:translateX(-60px);opacity:0}to{transform:none;opacity:1}}
+    @keyframes fromRight{from{transform:translateX(60px);opacity:0}to{transform:none;opacity:1}}
+    @keyframes hug{50%{transform:scale(1.08)}}
+    @keyframes land{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+    .scroll-shot{animation:tour 16s ease-in-out 1.5s infinite alternate}
+    .group:hover .scroll-shot{animation-play-state:paused}
+    @keyframes tour{0%,8%{object-position:50% 0}92%,100%{object-position:50% 100%}}
+    .home-shot{transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+    .group:hover .home-shot{transform:scale(1.04)}
+    .pass span{display:inline-block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+    .pass:hover span,.group:hover .pass span{transform:translateX(4px)}
+  }
+</style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+
+<header class="border-b border-rule">
+  <div class="max-w-page mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 flex-wrap">
+    <a href="./" class="font-serif text-xl shrink-0">The Collective</a>
+    <nav aria-label="Primary" class="flex items-center gap-x-5 gap-y-1 flex-wrap text-sm font-medium text-muted order-3 w-full sm:order-none sm:w-auto">
+      <a href="./" aria-current="page" class="hover:text-ink">Home</a>
+      <a class="hover:text-ink" href="/austin">Austin</a>
+      <a class="hover:text-ink" href="/lexington">Lexington</a>
+      <a href="./#work" class="hover:text-ink">Our Work</a>
+      <a href="./#team" class="hover:text-ink">About Us</a>
+    </nav>
+    <a href="#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-ink transition-colors shrink-0">Meet us</a>
+  </div>
+</header>
+
+<main class="max-w-page mx-auto px-4 sm:px-6">
+
+  <section class="py-20" aria-labelledby="hero">
+    <div class="faces flex -space-x-3 mb-8 w-max">
+      <img src="amelia.jpg" alt="Amelia Clay" class="face-a w-14 h-14 rounded-full object-cover ring-4 ring-paper bg-white">
+      <img src="courtney.jpg" alt="Courtney Travis" class="face-b w-14 h-14 rounded-full object-cover ring-4 ring-paper bg-white">
+    </div>
+    <h1 id="hero" class="land font-serif text-[2.6rem] leading-[1.05] sm:text-6xl sm:leading-[1.02] tracking-tight max-w-[17ch]">Someone taught us. Now we pass it on.</h1>
+    <div class="land-2 mt-7 space-y-4 text-lg text-muted max-w-memo leading-relaxed">
+      <p>Hey OpenAI, we're Amelia and Courtney, two friends who started The Collective. We believe small businesses should have the same technology as big companies, and someone in their corner to show them how to use it.</p>
+      <p>In Austin, Texas and Lexington, Kentucky, we sit down with owners, build the AI tools that help them make more sales and run smoother, and teach them to run it themselves. Then they pass it on.</p>
+    </div>
+    <div class="mt-9 flex flex-wrap gap-3 text-sm font-medium">
+      <a href="#story" class="bg-accent text-white rounded-full px-5 py-2.5 hover:bg-ink transition-colors">Read our story</a>
+      <a href="#work" class="border border-ink/20 rounded-full px-5 py-2.5 hover:border-ink transition-colors">Explore our work</a>
+    </div>
+  </section>
+
+  <section id="story" class="py-20 border-t border-rule" aria-labelledby="story-h">
+    <h2 id="story-h" class="font-serif text-3xl sm:text-4xl">Why we're called The Collective</h2>
+    <div class="mt-10 max-w-memo space-y-6 text-[1.125rem] leading-[1.8] text-muted">
+      <p>Years ago, my sandal company, Verao, was struggling. Someone took the time to teach me how to be a social media manager, set me up, and show me how to reuse the skills I already had. That income kept Verao alive for three more years.</p>
+      <p>I've lived by it ever since. There's no competition. There's room for all of us to succeed. If I can teach one person, and they pass it on to the next, that's where the value is.</p>
+      <p class="font-serif text-ink text-2xl sm:text-[1.75rem] leading-snug py-2">Every business is just people who started with an idea and a dream: something they love, to sell and to give back to others.</p>
+      <p>If we can be the one catalyst that keeps an owner's doors open, or helps them reach more customers, that's where the magic is. That's why we're here, and why we're applying together to be OpenWorks Partners, Amelia for Austin and Courtney for Lexington.</p>
+      <p class="text-sm text-ink font-medium">Amelia, for The Collective</p>
+    </div>
+
+    <div class="mt-14 max-w-memo">
+      <h3 class="text-sm font-semibold text-teal mb-2">Why us</h3>
+      <p class="text-muted text-[1.075rem] leading-[1.75]">Amelia has started companies from nothing, taught new real estate investors, spent 10+ years scaling programs at Meta, PayPal, Reddit and Airbnb, and built a 1,000+ member Austin community of short-term rental hosts. Courtney brings a multidisciplinary background in engineering, project management, and business operations, with experience across aerospace, manufacturing, and motorsports, and applies that practical, systems-first approach to AI. Together we know small business from both sides: the owner doing everything alone, and the systems that make work scale.</p>
+    </div>
+  </section>
+
+  <section id="work" class="py-20 border-t border-rule" aria-labelledby="proof-h">
+    <h2 id="proof-h" class="font-serif text-3xl sm:text-4xl">Our work</h2>
+    <p class="mt-3 max-w-memo text-muted leading-relaxed">Three small businesses, three challenges, and what we built so each owner could keep it running.</p>
+
+    <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch">
+
+      <article class="flex flex-col bg-card border border-rule rounded-2xl p-6 sm:p-7">
+        <div class="rounded-lg bg-lilac border border-rule mb-5 aspect-[4/5] p-5 flex flex-col justify-center gap-3" aria-hidden="true">
+          <div class="flex items-center justify-between text-xs font-semibold text-muted"><span>Sales funnel</span></div>
+          <div class="bg-white rounded-md border border-rule p-3"><p class="text-xs text-muted">New leads found</p><div class="mt-2 h-2 rounded-full bg-accent/80 w-[92%]"></div></div>
+          <div class="bg-white rounded-md border border-rule p-3"><p class="text-xs text-muted">Contacted</p><div class="mt-2 h-2 rounded-full bg-accent/60 w-[64%]"></div></div>
+          <div class="bg-white rounded-md border border-rule p-3"><p class="text-xs text-muted">In conversation</p><div class="mt-2 h-2 rounded-full bg-accent/40 w-[38%]"></div></div>
+          <div class="bg-white rounded-md border border-rule p-3"><p class="text-xs text-muted">Won</p><div class="mt-2 h-2 rounded-full bg-teal w-[18%]"></div></div>
+          <p class="text-[0.7rem] text-muted mt-1">Illustration of the funnel stages, not client data</p>
+        </div>
+        <p class="lead-tag">Led by Amelia</p>
+        <h3 class="font-serif text-2xl mt-2">A lead engine and CRM for Wayfinder</h3>
+        <dl class="mt-4 space-y-4 text-[0.975rem] leading-relaxed">
+          <div><dt class="font-semibold text-ink">The challenge</dt><dd class="text-muted mt-1">Adam runs Wayfinder, a small growth marketing agency for tabletop game, toy and hobby brands. He needed more sales.</dd></div>
+          <div><dt class="font-semibold text-ink">What we built</dt><dd class="text-muted mt-1">An AI agent that finds leads in his niche, feeding a CRM he uses to move every lead through his sales funnel.</dd></div>
+        </dl>
+      </article>
+
+      <a href="https://divinelighthealing-lifecoach.com" class="group flex flex-col bg-card border border-rule rounded-2xl p-6 sm:p-7 hover:border-ink/30 transition-colors">
+        <img src="divinelight-full.jpg" alt="The full Divine Light home page: hero, coaching package, client quote, services and guided meditations" class="scroll-shot w-full rounded-lg border border-rule mb-5 aspect-[4/5] object-cover">
+        <p class="lead-tag">Led by Amelia</p>
+        <h3 class="font-serif text-2xl mt-2">Divine Light</h3>
+        <dl class="mt-4 space-y-4 text-[0.975rem] leading-relaxed">
+          <div><dt class="font-semibold text-ink">The challenge</dt><dd class="text-muted mt-1">Akhilesh, a Reiki and healing coach, wanted an online presence and more sales.</dd></div>
+          <div><dt class="font-semibold text-ink">What we built</dt><dd class="text-muted mt-1">A website built with Codex, plus a membership portal where he uploads his audios and clients sign up for a subscription.</dd></div>
+        </dl>
+        <span class="pass mt-auto pt-5 text-sm font-medium text-accent">Visit the live site <span aria-hidden="true">&#8250;</span></span>
+      </a>
+
+      <a href="https://maid4more.com/" class="group flex flex-col bg-card border border-rule rounded-2xl p-6 sm:p-7 hover:border-ink/30 transition-colors">
+        <div class="rounded-lg border border-rule mb-5 aspect-[4/5] overflow-hidden">
+          <img src="maid4more-home.jpg" alt="The Maid4more home page: Turnovers finished to a guest-ready standard" class="home-shot w-full h-full object-cover object-left-top">
+        </div>
+        <p class="lead-tag">Led by Courtney</p>
+        <h3 class="font-serif text-2xl mt-2">Maid4more</h3>
+        <dl class="mt-4 space-y-4 text-[0.975rem] leading-relaxed">
+          <div><dt class="font-semibold text-ink">The challenge</dt><dd class="text-muted mt-1">A cleaning business serving short-term rental hosts in Central Kentucky needed an online presence, a way to book and schedule, and one tool to run the team.</dd></div>
+          <div><dt class="font-semibold text-ink">What we built</dt><dd class="text-muted mt-1">Its website, a quote-request and scheduling workflow, and an operating tool for the team, plus a digital shop with a free checklist and email waitlist.</dd></div>
+        </dl>
+        <blockquote class="mt-5 pt-5 border-t border-rule">
+          <p class="font-serif text-ink text-[1.05rem] leading-relaxed">"Courtney has helped me bring my cleaning business into the digital world, from building my website to showing me how AI and technology can help simplify running my business. As someone who isn't very tech-savvy, I appreciate how she takes the time to explain things in a way I can understand and finds solutions that make sense for my business."</p>
+          <cite class="block not-italic mt-3 text-sm font-semibold text-teal">Kellie, owner of Maid4more</cite>
+        </blockquote>
+        <span class="pass mt-auto pt-5 text-sm font-medium text-accent">Visit the live site <span aria-hidden="true">&#8250;</span></span>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="impact" class="py-20 border-t border-rule" aria-labelledby="impact-h">
+    <h2 id="impact-h" class="font-serif text-3xl sm:text-4xl">Two communities. One shared mission.</h2>
+    <p class="mt-3 max-w-memo text-muted leading-relaxed">Small businesses are most of the businesses in both of our cities, and close to half of the jobs. That's who we're here for.</p>
+
+    <div class="mt-10 grid md:grid-cols-2 gap-4">
+      <a href="/austin" class="group block rounded-2xl bg-lilac p-6 sm:p-8">
+        <p class="lead-tag">Austin, Texas metro, with Amelia</p>
+        <p class="font-serif text-5xl sm:text-6xl mt-3">301,266</p>
+        <p class="text-muted mt-1">small businesses</p>
+        <p class="font-serif text-3xl mt-6">48.1%</p>
+        <p class="text-muted mt-1">of all jobs are at small businesses</p>
+        <p class="pass mt-6 text-sm font-medium text-accent">More on Austin <span aria-hidden="true">&#8250;</span></p>
+      </a>
+      <a href="/lexington" class="group block rounded-2xl bg-lilac p-6 sm:p-8">
+        <p class="lead-tag">Lexington, Kentucky metro, with Courtney</p>
+        <p class="font-serif text-5xl sm:text-6xl mt-3">52,871</p>
+        <p class="text-muted mt-1">small businesses, 96.2% of all businesses</p>
+        <p class="font-serif text-3xl mt-6">43.8%</p>
+        <p class="text-muted mt-1">of all jobs are at small businesses</p>
+        <p class="pass mt-6 text-sm font-medium text-accent">More on Lexington <span aria-hidden="true">&#8250;</span></p>
+      </a>
+    </div>
+
+    <div class="mt-10 rounded-2xl border border-rule p-6 sm:p-8">
+      <h3 class="font-serif text-2xl">How it snowballs</h3>
+      <div class="mt-3 max-w-memo space-y-4 text-muted leading-[1.75]">
+        <p>Picture it: an owner comes to our free monthly session and learns to hand her follow-up emails to AI. That week she shows her front desk. The next month she brings the owner of the shop next door. Neither of them needs us to keep it going.</p>
+        <p>That's the snowball. We teach one, they teach the next, and every month starts bigger than the last. Each month, in each city, we host one free community session and give four full days of hands-on help, because someone once did this for us, and we know what it changes.</p>
+      </div>
+      <p class="mt-5 max-w-memo text-[1.075rem] leading-[1.75]">That's <strong class="font-semibold">12 community sessions and 48 hands-on days a year in each city</strong>, and the circle keeps growing after we leave.</p>
+      <div class="mt-6 grid md:grid-cols-2 gap-4">
+        <div class="rounded-xl bg-lilac p-5"><p class="lead-tag">Most impact in Austin</p><p class="text-muted mt-2 leading-relaxed">Short-term rental hosts and the cleaners and crews behind them, solo service businesses, women-owned and Hispanic-owned shops, and nonprofits raising more funds.</p></div>
+        <div class="rounded-xl bg-lilac p-5"><p class="lead-tag">Most impact in Lexington</p><p class="text-muted mt-2 leading-relaxed">Small service businesses like Maid4more, hospitality and short-term rentals, and family-run ag, equine and manufacturing suppliers.</p></div>
+      </div>
+    </div>
+    <p class="mt-6 text-xs text-muted max-w-memo">Source: U.S. Small Business Administration, Office of Advocacy, <a class="underline underline-offset-2 hover:text-ink" href="https://data.sba.gov/dataset/metropolitan-area-small-business-statistics-2025">2025 metropolitan area small business statistics</a> (2022 Census data). These numbers describe the size of the small-business base, not measured demand for AI services.</p>
+  </section>
+
+  <section class="pb-20" aria-labelledby="day-h">
+    <div class="bg-lilac rounded-2xl p-6 sm:p-10"><div class="max-w-memo">
+      <h3 id="day-h" class="font-serif text-2xl mb-3">First community day: build your Company Brain</h3>
+      <p class="text-muted leading-[1.75]">Owners bring everything that lives in their heads: prices, policies, how things get done, how they talk to customers. Together we put it in one place their team and AI tools can use. Everyone leaves with a working Company Brain they can keep adding to, so they stop answering the same questions and AI can actually help. Along the way, we'll cover how to protect sensitive business information, verify AI-generated outputs, and build the confidence to use these tools responsibly and independently.</p>
+      <h3 class="font-serif text-2xl mb-3 mt-8">Giving back</h3>
+      <p class="text-muted leading-[1.75]">We'll save days for nonprofits, especially groups that serve women experiencing homelessness, and local churches, and help them raise more money with AI: donor lists that stay organized, faster grant drafts, and thank-you notes and follow-ups that actually go out. Teams on tiny budgets get the most from every hour AI gives back.</p>
+    </div></div>
+  </section>
+
+  <section id="team" class="py-20 border-t border-rule" aria-labelledby="team-h">
+    <h2 id="team-h" class="font-serif text-3xl sm:text-4xl">The team</h2>
+    <div class="mt-10 divide-y divide-rule border-y border-rule">
+
+      <div class="py-8 grid grid-cols-[64px_1fr] sm:grid-cols-[88px_220px_1fr] gap-x-5 gap-y-2 items-start">
+        <img src="amelia.jpg" alt="Amelia Clay" class="w-16 h-16 sm:w-[88px] sm:h-[88px] rounded-full object-cover bg-white border border-rule">
+        <div>
+          <h3 class="font-serif text-2xl leading-tight">Amelia Clay</h3>
+          <p class="text-sm text-muted mt-1">Founder, Austin, Texas</p>
+        </div>
+        <div class="col-start-1 col-span-2 sm:col-start-3 sm:col-span-1 space-y-4 text-muted leading-relaxed">
+          <p>Amelia is a consultant by nature and an entrepreneur at heart. She started Verao, a sandal company, from nothing, and when it hit hard times, learning social media management from a mentor kept it alive three more years. That lesson became The Collective.</p>
+          <p>She went on to run Wayfinder, a growth marketing agency, and taught new real estate investors how to buy their first properties. She was a small business owner for many years, so she knows the late nights, the tight margins and the owner doing every job at once.</p>
+          <p>Over 10+ years she scaled programs at Meta, PayPal and Reddit before landing her dream job at Airbnb, where she's a Senior Program Manager working on agentic AI. She uses AI every day to optimize workflows and take programs from zero to one. Now she wants to bring those same skills to small businesses and nonprofits, in plain words.</p>
+          <p>In Austin she built a community of 1,000+ short-term rental hosts and has hosted its meetups for years, helping hosts set up their businesses and make more money. She builds what owners actually need: Company Brains, CRMs, websites, dashboards and AI workflows, and teaches them to run it on their own. She also loves helping nonprofits raise more money with less effort, especially groups that serve women experiencing homelessness, and local churches.</p>
+          <a href="https://www.linkedin.com/in/ameliakclay/" class="inline-block text-sm font-medium text-accent hover:underline underline-offset-4">LinkedIn profile</a>
+        </div>
+      </div>
+
+      <div class="py-8 grid grid-cols-[64px_1fr] sm:grid-cols-[88px_220px_1fr] gap-x-5 gap-y-2 items-start">
+        <img src="courtney.jpg" alt="Courtney Travis" class="w-16 h-16 sm:w-[88px] sm:h-[88px] rounded-full object-cover bg-white border border-rule">
+        <div>
+          <h3 class="font-serif text-2xl leading-tight">Courtney Travis</h3>
+          <p class="text-sm text-muted mt-1">Engineer &amp; Entrepreneur, Lexington, Kentucky</p>
+        </div>
+        <div class="col-start-1 col-span-2 sm:col-start-3 sm:col-span-1 text-muted leading-relaxed">
+          <p>Courtney brings a multidisciplinary background in engineering, project management, product development, and business operations, with experience across aerospace, manufacturing, technology, and motorsports. Her entrepreneurial experience and technical background have shaped a practical approach to problem-solving, with a particular interest in how emerging technologies can improve everyday business operations. Her recent projects explore AI-powered automation, intelligent business systems, and digital solutions for small businesses. With established connections in both Kentucky and Austin, she is interested in helping business owners turn emerging technology into practical opportunities.</p>
+          <a href="https://www.linkedin.com/in/courtney-travis-71a353173/" class="inline-block mt-4 text-sm font-medium text-accent hover:underline underline-offset-4">LinkedIn profile</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="py-24 border-t border-rule text-center" aria-label="Closing quote">
+    <figure class="max-w-[30ch] mx-auto">
+      <blockquote class="font-serif text-3xl sm:text-5xl leading-[1.15] tracking-tight">“Alone we can do so little; together we can do so much.”</blockquote>
+      <figcaption class="mt-6 text-sm text-muted">Helen Keller</figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer class="max-w-page mx-auto px-4 sm:px-6 py-8 border-t border-rule text-sm text-muted flex flex-wrap justify-between gap-3">
+  <span>The Collective: Amelia Clay and Courtney Travis</span>
+  <a href="https://openai.com/openworks/" class="hover:text-ink">About OpenWorks</a>
+</footer>
+</body>
+</html>
