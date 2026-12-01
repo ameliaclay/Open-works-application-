@@ -6,7 +6,7 @@
 <title>The Collective | Amelia Clay and Courtney Travis</title>
 <meta name="description" content="The Collective: two friends, Amelia Clay in Austin and Courtney Travis in Lexington, Kentucky, applying together to be OpenWorks Partners and give small businesses free, hands-on AI help.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com/3.4.16"></script>
@@ -14,7 +14,7 @@
 tailwind.config = {
   theme: {
     extend: {
-      colors: { paper:'#FFFFFF', card:'#FFFFFF', lilac:'#F5F5F5', lilac2:'#EDEDED', rule:'#E6E6E6', ink:'#111111', muted:'#5F5F5F', accent:'#111111', teal:'#111111' },
+      colors: { paper:'#FFFFFF', card:'#FFFFFF', lilac:'#F7F4FE', lilac2:'#E6DEFA', rule:'#ECE7F6', ink:'#1F1A2E', muted:'#5B5470', accent:'#1F1A2E', teal:'#1F1A2E', coral:'#F0605D', lav:'#E6DEFA' },
       fontFamily: { serif:['Newsreader','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
       maxWidth: { page:'1120px', memo:'620px' }
     }
@@ -24,17 +24,17 @@ tailwind.config = {
 <style>
   html{scroll-behavior:smooth}
   body{font-feature-settings:"tnum" 1}
-  :focus-visible{outline:2px solid #111111;outline-offset:3px;border-radius:4px}
-  nav a[aria-current="page"]{color:#111111;font-weight:600}
-  .lead-tag{font-size:.75rem;font-weight:600;letter-spacing:.01em;color:#111111}
-  #progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#111111;transform-origin:0 50%;transform:scaleX(0);z-index:60}
+  :focus-visible{outline:2px solid #1F1A2E;outline-offset:3px;border-radius:4px}
+  nav a[aria-current="page"]{color:#1F1A2E;font-weight:600}
+  .lead-tag{font-size:.75rem;font-weight:600;letter-spacing:.01em;color:#1F1A2E}
+  #progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#F0605D;transform-origin:0 50%;transform:scaleX(0);z-index:60}
   .marquee{display:flex;gap:3.5rem;width:max-content}
   .scroll-shot{object-position:50% 0}
-  .step{color:#BDBDBD;transition:color .4s ease}
-  .step.on{color:#111111}
+  .step{color:#C9C1DD;transition:color .4s ease}
+  .step.on{color:#1F1A2E}
   .step .step-body{max-height:0;overflow:hidden;opacity:0;transition:max-height .5s ease,opacity .4s ease}
   .step.on .step-body{max-height:10rem;opacity:1}
-  .ring{fill:none;stroke:#111111;stroke-width:1.5;transition:opacity .5s ease,transform .7s cubic-bezier(.2,.8,.2,1);transform-origin:200px 200px;transform-box:view-box}
+  .ring{fill:none;stroke:#F0605D;stroke-width:1.5;transition:opacity .5s ease,transform .7s cubic-bezier(.2,.8,.2,1);transform-origin:200px 200px;transform-box:view-box}
   .ring-label{transition:opacity .5s ease}
   .snow-off{opacity:.12}
   .snow-off.ring{transform:scale(.85)}
@@ -56,7 +56,7 @@ tailwind.config = {
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     .snow-off{opacity:1!important}.snow-off.ring{transform:none!important}
-    .step{color:#111111}.step .step-body{max-height:none;opacity:1}
+    .step{color:#1F1A2E}.step .step-body{max-height:none;opacity:1}
     #progress{display:none}
   }
   .flow{stroke-dasharray:6 8}
@@ -66,6 +66,14 @@ tailwind.config = {
     .pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
     @keyframes pulse{50%{transform:scale(1.35);opacity:.35}}
   }
+
+  h1,h2,h3{font-family:'Anton',Impact,sans-serif!important;font-weight:400;text-transform:uppercase;letter-spacing:.005em}
+  h3.text-sm{font-family:Inter,system-ui,sans-serif!important;font-weight:600;text-transform:none;letter-spacing:.01em}
+  .count,.stat-n{font-family:'Anton',Impact,sans-serif}
+  .pop{box-shadow:12px 12px 0 #E6DEFA}
+  .pop-c{box-shadow:12px 12px 0 #F0605D}
+  .av{box-shadow:0 0 0 3px #fff,0 0 0 6px #F0605D}
+  .hl{color:#F0605D}
 </style>
 </head>
 <body class="bg-paper text-ink font-sans antialiased">
@@ -73,7 +81,7 @@ tailwind.config = {
 
 <header class="border-b border-rule bg-paper/90 backdrop-blur sticky top-0 z-50">
   <div class="max-w-page mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 flex-wrap">
-    <a href="./" class="shrink-0 text-[1.9rem] leading-none" style="font-family:'Parisienne',cursive">The Collective</a>
+    <a href="./" class="shrink-0 text-[1.55rem] leading-none uppercase tracking-[.01em]" style="font-family:'Anton',Impact,sans-serif">The Collective</a>
     <nav aria-label="Primary" class="flex items-center gap-x-5 gap-y-1 flex-wrap text-sm font-medium text-muted order-3 w-full sm:order-none sm:w-auto">
       <a href="./" aria-current="page" class="hover:text-ink">Home</a>
       <a class="hover:text-ink" href="/austin">Austin</a>
@@ -81,7 +89,7 @@ tailwind.config = {
       <a href="./#work" class="hover:text-ink">Our Work</a>
       <a href="./#team" class="hover:text-ink">About Us</a>
     </nav>
-    <a href="#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-neutral-700 transition-colors shrink-0">Meet us</a>
+    <a href="#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-[#F0605D] transition-colors shrink-0">Meet us</a>
   </div>
 </header>
 
@@ -89,16 +97,16 @@ tailwind.config = {
 
   <!-- Chapter 1: hello -->
   <section class="px-4 sm:px-6 pt-6" aria-labelledby="hero">
-    <div class="max-w-page mx-auto bg-lilac rounded-[28px] px-5 sm:px-12 pt-14 sm:pt-20 overflow-hidden text-center">
+    <div class="max-w-page mx-auto px-5 sm:px-12 pt-14 sm:pt-20 pb-6 text-center">
       <p class="land text-sm font-medium text-teal">Hey OpenAI, we're Amelia and Courtney</p>
-      <h1 id="hero" class="land font-serif text-[2.3rem] leading-[1.04] sm:text-7xl sm:leading-[0.98] lg:text-[5.5rem] tracking-tight mt-4 max-w-[14ch] mx-auto">Someone taught us. Now we pass it on.</h1>
+      <h1 id="hero" class="land font-serif text-[2.3rem] leading-[1.04] sm:text-7xl sm:leading-[0.98] lg:text-[5.5rem] tracking-tight mt-4 max-w-[14ch] mx-auto">Someone taught us. Now we <span class="hl">pass it on.</span></h1>
       <p class="land-2 mt-6 text-lg text-muted max-w-[44ch] mx-auto leading-relaxed">Two friends applying together to be OpenWorks Partners: Amelia in Austin, and Courtney bringing OpenWorks to Lexington, Kentucky.</p>
       <div class="mt-12 flex justify-center items-end gap-3 sm:gap-6">
-        <figure class="face-a lift w-[44%] max-w-[290px] -rotate-3 origin-bottom">
+        <figure class="face-a lift pop w-[44%] max-w-[290px] -rotate-3 origin-bottom rounded-[22px] border border-rule">
           <img src="amelia.jpg" alt="Amelia Clay" class="w-full aspect-[4/5] object-cover object-top rounded-t-[22px] bg-white">
           <figcaption class="bg-white rounded-b-[22px] py-3 text-left px-3 sm:px-4"><span class="block font-serif text-base sm:text-xl">Amelia Clay</span><span class="text-xs sm:text-sm text-muted">Austin, Texas</span></figcaption>
         </figure>
-        <figure class="face-b lift w-[44%] max-w-[290px] rotate-3 origin-bottom mb-6">
+        <figure class="face-b lift pop-c w-[44%] max-w-[290px] rotate-3 origin-bottom mb-6 rounded-[22px] border border-rule">
           <img src="courtney.jpg" alt="Courtney Travis" class="w-full aspect-[4/5] object-cover object-top rounded-t-[22px] bg-white">
           <figcaption class="bg-white rounded-b-[22px] py-3 text-left px-3 sm:px-4"><span class="block font-serif text-base sm:text-xl">Courtney Travis</span><span class="text-xs sm:text-sm text-muted">Lexington, Kentucky</span></figcaption>
         </figure>
@@ -111,10 +119,10 @@ tailwind.config = {
     <p class="text-center text-sm text-muted mb-5">The skills we bring home, from</p>
     <div class="relative">
       <div class="marquee font-serif text-2xl sm:text-3xl text-ink/70 whitespace-nowrap" aria-hidden="true">
-        <span>Airbnb</span><span>Meta</span><span>PayPal</span><span>Reddit</span><span>Aerospace</span><span>Manufacturing</span><span>Motorsports</span><span>Verao</span><span>Wayfinder</span><span>Real estate investing</span>
-        <span>Airbnb</span><span>Meta</span><span>PayPal</span><span>Reddit</span><span>Aerospace</span><span>Manufacturing</span><span>Motorsports</span><span>Verao</span><span>Wayfinder</span><span>Real estate investing</span>
+        <span>Airbnb</span><span>Meta</span><span>PayPal</span><span>Reddit</span><span>Aerospace</span><span>Manufacturing</span><span>Motorsports</span><span>Verão</span><span>Wayfinder</span><span>Real estate investing</span>
+        <span>Airbnb</span><span>Meta</span><span>PayPal</span><span>Reddit</span><span>Aerospace</span><span>Manufacturing</span><span>Motorsports</span><span>Verão</span><span>Wayfinder</span><span>Real estate investing</span>
       </div>
-      <p class="sr-only">Airbnb, Meta, PayPal, Reddit, aerospace, manufacturing, motorsports, Verao, Wayfinder and real estate investing.</p>
+      <p class="sr-only">Airbnb, Meta, PayPal, Reddit, aerospace, manufacturing, motorsports, Verão, Wayfinder and real estate investing.</p>
       <div class="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-white"></div>
       <div class="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-white"></div>
     </div>
@@ -128,7 +136,7 @@ tailwind.config = {
         <h2 id="story-h" class="font-serif text-4xl sm:text-5xl leading-[1.05]">Why we're called The Collective</h2>
       </div>
       <div class="max-w-memo space-y-7 text-[1.15rem] leading-[1.8] text-muted">
-        <p>Years ago, Amelia's sandal company, Verao, was struggling. Someone took the time to teach her how to be a social media manager, set her up, and show her how to reuse the skills she already had. That income kept Verao alive for three more years.</p>
+        <p>Years ago, Amelia ran a sandal company called Verão, and it was struggling. Someone took the time to teach her how to be a social media manager. They set her up and showed her how to reuse the skills she already had. That income kept Verão alive for three more years.</p>
         <p>We've lived by it ever since. There's no competition. There's room for all of us to succeed. If we can teach one person, and they pass it on to the next, that's where the value is.</p>
         <p class="font-serif text-ink text-3xl sm:text-[2.4rem] leading-[1.2] py-4">Every business is just people who started with an idea and a dream: something they love, to sell and to give back to others.</p>
         <p>If we can be the one catalyst that keeps an owner's doors open, or helps them reach more customers, that's where the magic is. That's why we're applying together.</p>
@@ -142,17 +150,17 @@ tailwind.config = {
       </div>
       <div class="space-y-6">
         <div class="rounded-3xl border border-rule p-7 sm:p-9 grid sm:grid-cols-[96px_1fr] gap-6 items-start">
-          <img src="amelia.jpg" alt="" class="w-24 h-24 rounded-full object-cover object-top bg-white border border-rule">
+          <img src="amelia.jpg" alt="" class="w-24 h-24 rounded-full object-cover object-top bg-white av">
           <div>
             <h3 class="font-serif text-2xl">Amelia</h3>
             <p class="mt-2 text-muted leading-relaxed">By day, Amelia is a program manager at Airbnb, building with AI to automate workflows and take new programs from zero to one, after Meta, PayPal and Reddit. On the side, she builds for small businesses. She has started companies, taught new real estate investors, and built a 1,000+ member Austin community of short-term rental hosts.</p>
           </div>
         </div>
         <div class="rounded-3xl border border-rule p-7 sm:p-9 grid sm:grid-cols-[96px_1fr] gap-6 items-start">
-          <img src="courtney.jpg" alt="" class="w-24 h-24 rounded-full object-cover object-top bg-white border border-rule">
+          <img src="courtney.jpg" alt="" class="w-24 h-24 rounded-full object-cover object-top bg-white av">
           <div>
             <h3 class="font-serif text-2xl">Courtney</h3>
-            <p class="mt-2 text-muted leading-relaxed">By day, Courtney is an engineer with a multidisciplinary background in engineering, project management and business operations, across aerospace, manufacturing and motorsports, where processes have to work every single time. On the side, she applies that practical, systems-first approach to AI, building websites, workflows and automation for small businesses like Maid4more.</p>
+            <p class="mt-2 text-muted leading-relaxed">By day, Courtney is an engineer with a multidisciplinary background in engineering, project management and business operations, across aerospace, manufacturing and motorsports, where processes have to work every single time. On the side, she applies that practical, systems-first approach to AI, building websites, workflows and automation for small businesses like Maid4more. From making her own first investments, she knows how hard running a business is, and how much AI can unlock for owners doing it all.</p>
           </div>
         </div>
         <p class="font-serif text-2xl sm:text-3xl leading-snug pt-4 max-w-[30ch]">Together we know small business from both sides: the owner doing everything alone, and the systems that make work scale. We bring those tools home.</p>
@@ -161,18 +169,19 @@ tailwind.config = {
 
     <!-- Chapter 4: the work -->
     <section id="work" class="py-20 sm:py-28 border-t border-rule" aria-labelledby="proof-h">
-      <h2 id="proof-h" class="font-serif text-4xl sm:text-5xl leading-[1.05] max-w-[18ch]">Three owners. What they can run on their own now.</h2>
+      <h2 id="proof-h" class="font-serif text-4xl sm:text-5xl leading-[1.05] max-w-[18ch]">Three owners. What they can now run on their own.</h2>
 
       <div class="mt-14 space-y-20">
 
         <article class="grid md:grid-cols-[1fr_1.1fr] gap-6 md:gap-12 items-center">
-          <a href="https://maid4more.com/" class="lift block rounded-2xl border border-rule overflow-hidden aspect-[16/10]">
+          <a href="https://maid4more.com/" class="lift pop-c block rounded-2xl border border-rule overflow-hidden aspect-[16/10]">
             <img src="maid4more-home.jpg" alt="The Maid4more home page: Turnovers finished to a guest-ready standard" class="w-full h-full object-cover object-left-top">
           </a>
           <div>
             <p class="lead-tag">Maid4more, Nicholasville, Kentucky, with Courtney</p>
             <h3 class="font-serif text-3xl mt-2 leading-tight">Bringing a cleaning business into the digital world</h3>
-            <p class="mt-4 text-muted leading-relaxed">Kellie runs Maid4more, cleaning short-term rentals across Central Kentucky. She needed customers to find her, a simple way to request and schedule cleanings, and one place to run her team. Courtney built her website, a quote-request and scheduling workflow and an operating tool for the team, then showed Kellie how AI can simplify the rest.</p>
+            <p class="mt-4 text-muted leading-relaxed">Kellie runs Maid4more, a short-term rental cleaning business in Central Kentucky. She needed customers to find her, an easy way to book cleanings, and one place to manage her team. Courtney built her a website, a quote and scheduling workflow, and a tool to run the team, then showed her how AI can take on more of the day-to-day.</p>
+            <p class="mt-4 font-semibold text-ink leading-relaxed">Now Kellie runs her quotes, scheduling and team on her own.</p>
             <blockquote class="mt-6 border-t border-rule pt-6">
               <p class="font-serif text-ink text-xl leading-relaxed">"As someone who isn't very tech-savvy, I appreciate how she takes the time to explain things in a way I can understand and finds solutions that make sense for my business."</p>
               <cite class="block not-italic mt-3 text-sm font-semibold text-teal">Kellie, owner of Maid4more</cite>
@@ -182,27 +191,31 @@ tailwind.config = {
 
         <article class="grid md:grid-cols-[1.1fr_1fr] gap-6 md:gap-12 items-center">
           <div class="md:order-2">
-            <a href="https://divinelighthealing-lifecoach.com" class="lift block rounded-2xl border border-rule overflow-hidden aspect-[16/10]">
+            <a href="https://divinelighthealing-lifecoach.com" class="lift pop block rounded-2xl border border-rule overflow-hidden aspect-[16/10]">
               <img src="divinelight-full.jpg" alt="The full Divine Light home page: hero, coaching package, client quote, services and guided meditations" class="scroll-shot w-full h-full object-cover">
             </a>
           </div>
           <div class="md:order-1">
             <p class="lead-tag">Divine Light, Beaverton, Oregon, with Amelia</p>
             <h3 class="font-serif text-3xl mt-2 leading-tight">From an idea to a full online practice</h3>
-            <p class="mt-4 text-muted leading-relaxed">Akhilesh is a Reiki and healing coach who wanted people to find him online and a way to earn beyond one-on-one sessions. Amelia built his website with Codex, plus a membership portal where he uploads his guided audios and clients subscribe. He adds new audios himself.</p>
+            <p class="mt-4 text-muted leading-relaxed">Akhilesh, a Reiki and healing coach, wanted clients to find him online and a way to earn beyond one-on-one sessions. Amelia built his website with Codex, plus a membership portal where clients subscribe to his guided audios.</p>
+            <p class="mt-4 font-semibold text-ink leading-relaxed">Now Akhilesh adds new audios to his library on his own.</p>
             <a href="https://divinelighthealing-lifecoach.com/testimonials" class="inline-block mt-4 text-sm font-medium text-accent hover:underline underline-offset-4">Read his clients' reviews</a>
           </div>
         </article>
 
         <article class="grid md:grid-cols-[1fr_1.1fr] gap-6 md:gap-12 items-center">
-          <div class="rounded-2xl bg-lilac aspect-[16/10] p-7 sm:p-10 flex flex-col justify-center">
-            <p class="font-serif text-3xl sm:text-4xl leading-tight">Find the leads.<br>Work the funnel.<br>Own the pipeline.</p>
-            <p class="mt-4 text-sm text-muted">Wayfinder's sales system, built with Adam</p>
+          <div class="lift pop-c rounded-2xl border border-rule bg-white aspect-[16/10] p-5 sm:p-8 flex flex-col justify-center">
+            <div class="rounded-xl border border-rule bg-white overflow-hidden shadow-sm">
+              <img src="wayfinder-crm.jpg" alt="Wayfinder's CRM: 73 prospects sorted into Tabletop, D&amp;D Creators, VTT and Digital, and Roundel ads, with a 'who to call next' list" class="w-full block" loading="lazy">
+            </div>
+            <p class="mt-4 text-sm text-muted">Wayfinder's CRM: 73 prospects, ranked by who to call next</p>
           </div>
           <div>
             <p class="lead-tag">Wayfinder, growth marketing agency, with Amelia</p>
             <h3 class="font-serif text-3xl mt-2 leading-tight">A lead engine for a small agency</h3>
-            <p class="mt-4 text-muted leading-relaxed">Adam runs Wayfinder, a small growth marketing agency for tabletop game, toy and hobby brands. He needed more sales. Amelia built an AI agent that finds leads in his niche and feeds them into a CRM, and showed him how to run his whole sales funnel from it himself.</p>
+            <p class="mt-4 text-muted leading-relaxed">Adam runs Wayfinder, a small growth marketing agency for tabletop game, toy and hobby brands, and he needed more sales. Amelia built an AI agent that finds leads in his niche and feeds them into a CRM, then showed him how to work it.</p>
+            <p class="mt-4 font-semibold text-ink leading-relaxed">Now Adam runs his whole sales funnel on his own.</p>
           </div>
         </article>
 
@@ -222,12 +235,12 @@ tailwind.config = {
         <li class="lift rounded-3xl border border-rule p-7">
           <p class="lead-tag">Finding new customers</p>
           <p class="mt-2 text-sm text-muted">Like the targeted restaurant outreach for Ghost Grow 843 in Charleston</p>
-          <p class="mt-4 text-ink leading-relaxed">Amelia built Wayfinder an AI agent that finds leads in its niche, so Adam stops hunting by hand and spends his time selling.</p>
+          <p class="mt-4 text-ink leading-relaxed">Amelia built Wayfinder an AI agent that finds leads in its niche, so Adam now spends his time selling instead of hunting by hand.</p>
         </li>
         <li class="lift rounded-3xl border border-rule p-7">
           <p class="lead-tag">Hours back from busywork</p>
           <p class="mt-2 text-sm text-muted">Like the inventory and vendor-price checks for Sign Badgers in Fargo</p>
-          <p class="mt-4 text-ink leading-relaxed">Our Company Brain workshop puts an owner's prices, policies and how-tos in one place, so the team stops asking the same questions and AI can answer them.</p>
+          <p class="mt-4 text-ink leading-relaxed">Our Company Brain workshop will put an owner's prices, policies and how-tos in one place, so the team can stop asking the same questions and let AI answer them.</p>
         </li>
         <li class="lift rounded-3xl border border-rule p-7">
           <p class="lead-tag">A business taken online</p>
@@ -244,7 +257,7 @@ tailwind.config = {
   </div>
 
   <!-- Chapter 5: the snowball, scroll-driven -->
-  <section id="snowball" class="border-t border-rule bg-lilac" aria-labelledby="snow-h">
+  <section id="snowball" class="border-t border-rule bg-white" aria-labelledby="snow-h">
     <div id="snow-track" class="lg:h-[260vh]">
       <div class="lg:sticky lg:top-16 lg:h-[calc(100vh-4rem)] flex items-center">
         <div class="max-w-page mx-auto px-4 sm:px-6 py-20 lg:py-0 w-full grid lg:grid-cols-2 gap-12 items-center">
@@ -263,9 +276,9 @@ tailwind.config = {
               <circle class="ring snow-ring" data-i="3" cx="200" cy="200" r="190"/>
               <circle class="ring snow-ring" data-i="2" cx="200" cy="200" r="142"/>
               <circle class="ring snow-ring" data-i="1" cx="200" cy="200" r="94"/>
-              <circle cx="200" cy="200" r="46" fill="#111111"/>
+              <circle cx="200" cy="200" r="46" fill="#1F1A2E"/>
               <text x="200" y="205" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#fff">One owner</text>
-              <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#111111" stroke="#F5F5F5" stroke-width="8" paint-order="stroke" text-anchor="middle">
+              <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#1F1A2E" stroke="#FFFFFF" stroke-width="8" paint-order="stroke" text-anchor="middle">
                 <text class="ring-label snow-ring" data-i="1" x="200" y="128">Their team</text>
                 <text class="ring-label snow-ring" data-i="2" x="200" y="80">The shop next door</text>
                 <text class="ring-label snow-ring" data-i="3" x="200" y="32">The whole city</text>
@@ -286,14 +299,14 @@ tailwind.config = {
       <figure class="mt-10 rounded-3xl border border-rule p-4 sm:p-8">
         <svg viewBox="0 0 800 220" role="img" aria-labelledby="arc-t" class="w-full h-auto">
           <title id="arc-t">A line connecting Austin, Texas and Lexington, Kentucky</title>
-          <path d="M150 170 C 300 70, 500 70, 650 120" fill="none" stroke="#111111" stroke-width="2" class="flow"/>
-          <circle class="pulse" cx="150" cy="170" r="16" fill="#111111" opacity=".25"/>
-          <circle cx="150" cy="170" r="8" fill="#111111"/>
-          <circle class="pulse" cx="650" cy="120" r="16" fill="#111111" opacity=".25"/>
-          <circle cx="650" cy="120" r="8" fill="#111111"/>
-          <text x="150" y="205" text-anchor="middle" font-family="Newsreader,serif" font-size="22" fill="#111111">Austin, Texas</text>
-          <text x="650" y="160" text-anchor="middle" font-family="Newsreader,serif" font-size="22" fill="#111111">Lexington, Kentucky</text>
-          <text x="400" y="30" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#5F5F5F">Two friends, two cities, one way of working</text>
+          <path d="M150 170 C 300 70, 500 70, 650 120" fill="none" stroke="#1F1A2E" stroke-width="2" class="flow" style="stroke:#F0605D"/>
+          <circle class="pulse" cx="150" cy="170" r="16" fill="#F0605D" opacity=".25"/>
+          <circle cx="150" cy="170" r="8" fill="#1F1A2E"/>
+          <circle class="pulse" cx="650" cy="120" r="16" fill="#F0605D" opacity=".25"/>
+          <circle cx="650" cy="120" r="8" fill="#1F1A2E"/>
+          <text x="150" y="205" text-anchor="middle" font-family="Newsreader,serif" font-size="22" fill="#1F1A2E">Austin, Texas</text>
+          <text x="650" y="160" text-anchor="middle" font-family="Newsreader,serif" font-size="22" fill="#1F1A2E">Lexington, Kentucky</text>
+          <text x="400" y="30" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#5B5470">Two friends, two cities, one way of working</text>
         </svg>
       </figure>
 
@@ -324,26 +337,26 @@ tailwind.config = {
         <div class="rounded-3xl border border-rule p-7 sm:p-9">
           <svg viewBox="0 0 360 170" role="img" aria-labelledby="brain-t" class="w-full h-auto mb-6">
             <title id="brain-t">Prices, policies, how-tos and customer voice flow into one Company Brain, which ChatGPT and the team can use</title>
-            <g font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#111111">
-              <rect x="0" y="6" width="96" height="28" rx="14" fill="#F5F5F5"/><text x="48" y="24" text-anchor="middle">Prices</text>
-              <rect x="0" y="48" width="96" height="28" rx="14" fill="#F5F5F5"/><text x="48" y="66" text-anchor="middle">Policies</text>
-              <rect x="0" y="90" width="96" height="28" rx="14" fill="#F5F5F5"/><text x="48" y="108" text-anchor="middle">How-tos</text>
-              <rect x="0" y="132" width="96" height="28" rx="14" fill="#F5F5F5"/><text x="48" y="150" text-anchor="middle">Customer voice</text>
+            <g font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#1F1A2E">
+              <rect x="0" y="6" width="96" height="28" rx="14" fill="#E6DEFA"/><text x="48" y="24" text-anchor="middle">Prices</text>
+              <rect x="0" y="48" width="96" height="28" rx="14" fill="#E6DEFA"/><text x="48" y="66" text-anchor="middle">Policies</text>
+              <rect x="0" y="90" width="96" height="28" rx="14" fill="#E6DEFA"/><text x="48" y="108" text-anchor="middle">How-tos</text>
+              <rect x="0" y="132" width="96" height="28" rx="14" fill="#E6DEFA"/><text x="48" y="150" text-anchor="middle">Customer voice</text>
             </g>
-            <g stroke="#111111" stroke-width="1.5" fill="none" class="flow">
+            <g stroke="#1F1A2E" stroke-width="1.5" fill="none" class="flow">
               <path d="M96 20 C 130 20, 130 85, 150 85"/><path d="M96 62 C 125 62, 125 85, 150 85"/>
               <path d="M96 104 C 125 104, 125 85, 150 85"/><path d="M96 146 C 130 146, 130 85, 150 85"/>
               <path d="M240 85 L 268 85"/>
             </g>
-            <rect x="150" y="55" width="90" height="60" rx="14" fill="#111111"/>
+            <rect x="150" y="55" width="90" height="60" rx="14" fill="#1F1A2E"/>
             <text x="195" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#fff">Company</text>
             <text x="195" y="97" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#fff">Brain</text>
-            <rect x="268" y="60" width="92" height="50" rx="14" fill="none" stroke="#111111" stroke-width="1.5"/>
-            <text x="314" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#111111">ChatGPT</text>
-            <text x="314" y="97" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#111111">+ the team</text>
+            <rect x="268" y="60" width="92" height="50" rx="14" fill="none" stroke="#1F1A2E" stroke-width="1.5"/>
+            <text x="314" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#1F1A2E">ChatGPT</text>
+            <text x="314" y="97" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#1F1A2E">+ the team</text>
           </svg>
           <h3 id="day-h" class="font-serif text-2xl sm:text-3xl mb-3">Our first workshop: build your Company Brain</h3>
-          <p class="text-muted leading-[1.75]">Owners and their teams bring everything that lives in their heads: prices, policies, how things get done, how they talk to customers. Together we put it in one place that ChatGPT and their other tools can use. Everyone leaves with a working Company Brain they can keep adding to. Along the way we cover how to protect sensitive business information, check what AI gives back, and use these tools with confidence on their own.</p>
+          <p class="text-muted leading-[1.75]">Owners and their teams will bring everything that lives in their heads: prices, policies, how things get done, how they talk to customers. Together we'll put it in one place that ChatGPT and their other tools can use. Everyone will leave with a working Company Brain they can keep adding to. Along the way we'll cover how to protect sensitive business information, check what AI gives back, and use these tools with confidence on their own.</p>
         </div>
         <div class="rounded-3xl border border-rule p-7 sm:p-9">
           <h3 class="font-serif text-2xl sm:text-3xl mb-3">Giving back, on our own time</h3>
@@ -358,20 +371,20 @@ tailwind.config = {
       <div class="mt-10 divide-y divide-rule border-y border-rule">
 
         <div class="py-8 grid grid-cols-[64px_1fr] sm:grid-cols-[88px_220px_1fr] gap-x-5 gap-y-2 items-start">
-          <img src="amelia.jpg" alt="" class="w-16 h-16 sm:w-[88px] sm:h-[88px] rounded-full object-cover object-top bg-white border border-rule">
+          <img src="amelia.jpg" alt="" class="w-16 h-16 sm:w-[88px] sm:h-[88px] rounded-full object-cover object-top bg-white av">
           <div>
             <h3 class="font-serif text-2xl leading-tight">Amelia Clay</h3>
             <p class="text-sm text-muted mt-1">Founder, Austin, Texas</p>
           </div>
           <div class="col-start-1 col-span-2 sm:col-start-3 sm:col-span-1 space-y-4 text-muted leading-relaxed">
-            <p>A consultant by nature and a small business owner for many years. Amelia started Verao, ran Wayfinder, a growth marketing agency, and taught new real estate investors how to buy their first properties. She knows the late nights, the tight margins and the owner doing every job at once.</p>
+            <p>A consultant by nature and a small business owner for many years. Amelia started Verão, ran Wayfinder, a growth marketing agency, and taught new real estate investors how to buy their first properties. She knows the late nights, the tight margins and the owner doing every job at once.</p>
             <p>After 10+ years scaling programs at Meta, PayPal and Reddit, she landed her dream job at Airbnb, where she's a program manager working on agentic AI by day. In Austin she built a 1,000+ member community of short-term rental hosts and has hosted its meetups for years.</p>
             <a href="https://www.linkedin.com/in/ameliakclay/" class="inline-block text-sm font-medium text-accent hover:underline underline-offset-4">LinkedIn profile</a>
           </div>
         </div>
 
         <div class="py-8 grid grid-cols-[64px_1fr] sm:grid-cols-[88px_220px_1fr] gap-x-5 gap-y-2 items-start">
-          <img src="courtney.jpg" alt="" class="w-16 h-16 sm:w-[88px] sm:h-[88px] rounded-full object-cover object-top bg-white border border-rule">
+          <img src="courtney.jpg" alt="" class="w-16 h-16 sm:w-[88px] sm:h-[88px] rounded-full object-cover object-top bg-white av">
           <div>
             <h3 class="font-serif text-2xl leading-tight">Courtney Travis</h3>
             <p class="text-sm text-muted mt-1">Engineer &amp; Entrepreneur, Lexington, Kentucky</p>

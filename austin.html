@@ -6,7 +6,7 @@
 <title>Austin | The Collective</title>
 <meta name="description" content="Amelia Clay brings The Collective's hands-on AI help to small businesses in Austin, Texas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com/3.4.16"></script>
@@ -14,7 +14,7 @@
 tailwind.config = {
   theme: {
     extend: {
-      colors: { paper:'#FFFFFF', card:'#FFFFFF', lilac:'#F5F5F5', rule:'#E6E6E6', ink:'#111111', muted:'#5F5F5F', accent:'#111111', teal:'#111111' },
+      colors: { paper:'#FFFFFF', card:'#FFFFFF', lilac:'#F7F4FE', lilac2:'#E6DEFA', rule:'#ECE7F6', ink:'#1F1A2E', muted:'#5B5470', accent:'#1F1A2E', teal:'#1F1A2E', coral:'#F0605D', lav:'#E6DEFA' },
       fontFamily: { serif:['Newsreader','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
       maxWidth: { page:'1120px', memo:'620px' }
     }
@@ -25,16 +25,24 @@ tailwind.config = {
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{font-feature-settings:"tnum" 1}
-  :focus-visible{outline:2px solid #111111;outline-offset:3px;border-radius:4px}
-  nav a[aria-current="page"]{color:#111111;font-weight:600}
-  .lead-tag{font-size:.75rem;font-weight:600;letter-spacing:.01em;color:#111111}
+  :focus-visible{outline:2px solid #1F1A2E;outline-offset:3px;border-radius:4px}
+  nav a[aria-current="page"]{color:#1F1A2E;font-weight:600}
+  .lead-tag{font-size:.75rem;font-weight:600;letter-spacing:.01em;color:#1F1A2E}
+
+  h1,h2,h3{font-family:'Anton',Impact,sans-serif!important;font-weight:400;text-transform:uppercase;letter-spacing:.005em}
+  h3.text-sm{font-family:Inter,system-ui,sans-serif!important;font-weight:600;text-transform:none;letter-spacing:.01em}
+  .count,.stat-n{font-family:'Anton',Impact,sans-serif}
+  .pop{box-shadow:12px 12px 0 #E6DEFA}
+  .pop-c{box-shadow:12px 12px 0 #F0605D}
+  .av{box-shadow:0 0 0 3px #fff,0 0 0 6px #F0605D}
+  .hl{color:#F0605D}
 </style>
 </head>
 <body class="bg-paper text-ink font-sans antialiased">
 
 <header class="border-b border-rule">
   <div class="max-w-page mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 flex-wrap">
-    <a href="./" class="shrink-0 text-[1.9rem] leading-none" style="font-family:'Parisienne',cursive">The Collective</a>
+    <a href="./" class="shrink-0 text-[1.55rem] leading-none uppercase tracking-[.01em]" style="font-family:'Anton',Impact,sans-serif">The Collective</a>
     <nav aria-label="Primary" class="flex items-center gap-x-5 gap-y-1 flex-wrap text-sm font-medium text-muted order-3 w-full sm:order-none sm:w-auto">
       <a href="./" class="hover:text-ink">Home</a>
       <a aria-current="page" class="hover:text-ink" href="/austin">Austin</a>
@@ -42,7 +50,7 @@ tailwind.config = {
       <a href="./#work" class="hover:text-ink">Our Work</a>
       <a href="./#team" class="hover:text-ink">About Us</a>
     </nav>
-    <a href="./#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-neutral-700 transition-colors shrink-0">Meet us</a>
+    <a href="./#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-[#F0605D] transition-colors shrink-0">Meet us</a>
   </div>
 </header>
 
@@ -57,10 +65,10 @@ tailwind.config = {
   <section class="py-16 border-t border-rule" aria-labelledby="stats-h">
     <h2 id="stats-h" class="font-serif text-3xl sm:text-4xl">Austin's small businesses</h2>
     <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-4">
-      <div class="rounded-2xl bg-lilac p-6"><p class="font-serif text-4xl">301,266</p><p class="text-sm text-muted mt-2">small businesses in the metro, 99.2% of all businesses there</p></div>
-      <div class="rounded-2xl bg-lilac p-6"><p class="font-serif text-4xl">474,056</p><p class="text-sm text-muted mt-2">people employed by small businesses, 48.1% of metro jobs</p></div>
-      <div class="rounded-2xl bg-lilac p-6"><p class="font-serif text-4xl">95.4%</p><p class="text-sm text-muted mt-2">of metro employers are small businesses</p></div>
-      <div class="rounded-2xl bg-lilac p-6"><p class="font-serif text-4xl">44.4%</p><p class="text-sm text-muted mt-2">of small businesses are women-owned</p></div>
+      <div class="rounded-2xl bg-lilac p-6"><p class="stat-n text-4xl">301,266</p><p class="text-sm text-muted mt-2">small businesses in the metro, 99.2% of all businesses there</p></div>
+      <div class="rounded-2xl bg-lilac p-6"><p class="stat-n text-4xl">474,056</p><p class="text-sm text-muted mt-2">people employed by small businesses, 48.1% of metro jobs</p></div>
+      <div class="rounded-2xl bg-lilac p-6"><p class="stat-n text-4xl">95.4%</p><p class="text-sm text-muted mt-2">of metro employers are small businesses</p></div>
+      <div class="rounded-2xl bg-lilac p-6"><p class="stat-n text-4xl">44.4%</p><p class="text-sm text-muted mt-2">of small businesses are women-owned</p></div>
     </div>
     <p class="mt-6 text-xs text-muted max-w-memo">Source: U.S. Small Business Administration, Office of Advocacy, Austin-Round Rock-San Marcos, TX metro, <a class="underline underline-offset-2 hover:text-ink" href="https://data.sba.gov/dataset/metropolitan-area-small-business-statistics-2025">2025 small business statistics</a> (2022 Census data). These numbers describe the size of the small-business base, not measured demand for AI services.</p>
   </section>
@@ -68,7 +76,7 @@ tailwind.config = {
   <section class="py-16 border-t border-rule" aria-labelledby="snow-h">
     <h2 id="snow-h" class="font-serif text-3xl sm:text-4xl">The snowball</h2>
     <div class="mt-4 max-w-memo space-y-4 text-[1.075rem] leading-[1.75] text-muted">
-      <p>Picture it in Austin: an owner comes to our free monthly session and learns to hand her follow-up emails to AI. That week she shows her front desk. The next month she brings the owner of the shop next door. Neither of them needed us to keep it going. That's the snowball: we teach one, they teach the next, and every month starts bigger than the last.</p>
+      <p>Picture it in Austin: an owner comes to our free monthly session and learns to hand her follow-up emails to AI. That week she shows her front desk. The next month she brings the owner of the shop next door. Neither of them needs us to keep it going. That's the snowball: we teach one, they teach the next, and every month starts bigger than the last.</p>
       <p class="text-ink">We're two friends applying together, as The Collective, to be OpenWorks Partners in Austin and Lexington, because we've seen what one person in your corner can do. Amelia leads Austin.</p>
     </div>
     <div class="mt-8 max-w-memo space-y-4 text-[1.075rem] leading-[1.75] text-muted">
@@ -100,7 +108,7 @@ tailwind.config = {
       </article>
       <article class="bg-card border border-rule rounded-2xl p-6">
         <h3 class="font-serif text-xl">1,000+ short-term rental hosts</h3>
-        <p class="text-muted mt-2 leading-relaxed text-[0.975rem]">An Austin community that helped hosts set up their businesses and make more money.</p>
+        <p class="text-muted mt-2 leading-relaxed text-[0.975rem]">An Austin community that helps hosts set up their businesses and make more money.</p>
       </article>
     </div>
   </section>
