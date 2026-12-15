@@ -99,16 +99,17 @@ tailwind.config = {
 <div id="progress" aria-hidden="true"></div>
 
 <header class="border-b border-rule bg-paper/90 backdrop-blur sticky top-0 z-50">
-  <div class="max-w-page mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 flex-wrap">
+  <div class="max-w-page mx-auto px-4 sm:px-6 min-h-16 py-3 lg:py-0 lg:h-16 flex items-center justify-between gap-3 flex-wrap">
     <a href="./" class="shrink-0 text-[1.55rem] leading-none uppercase tracking-[.01em]" style="font-family:'Anton',Impact,sans-serif">The Collective</a>
-    <nav aria-label="Primary" class="flex items-center gap-x-5 gap-y-1 flex-wrap text-sm font-medium text-muted order-3 w-full sm:order-none sm:w-auto">
+    <nav aria-label="Primary" class="flex items-center gap-x-5 gap-y-1 flex-wrap text-sm font-medium text-muted order-3 w-full lg:order-none lg:w-auto">
       <a href="./" aria-current="page" class="hover:text-ink">Home</a>
       <a class="hover:text-ink" href="/austin">Austin</a>
       <a class="hover:text-ink" href="/lexington">Lexington</a>
       <a href="./#work" class="hover:text-ink">Our Work</a>
       <a href="./#team" class="hover:text-ink">About Us</a>
+      <a href="/work-with-us" class="hover:text-ink">Work With Us</a>
     </nav>
-    <a href="#team" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-[#F0605D] transition-colors shrink-0">Meet us</a>
+    <a href="/work-with-us#inquire" class="text-sm font-medium bg-accent text-white rounded-full px-4 py-2 hover:bg-[#F0605D] hover:text-ink transition-colors shrink-0">Book a call</a>
   </div>
 </header>
 
@@ -192,7 +193,7 @@ tailwind.config = {
 
       <div class="mt-14 space-y-20">
 
-        <article class="grid md:grid-cols-[1fr_1.1fr] gap-6 md:gap-12 items-center">
+        <article id="maid4more" class="scroll-mt-24 grid md:grid-cols-[1fr_1.1fr] gap-6 md:gap-12 items-center">
           <a href="https://maid4more.com/" class="lift pop-c block rounded-2xl border border-rule overflow-hidden aspect-[16/10]">
             <img src="maid4more-full.jpg" alt="The full Maid4more home page: turnovers finished to a guest-ready standard, two ways to work with them, and their cleaning services" class="scroll-shot w-full h-full object-cover">
           </a>
@@ -208,7 +209,7 @@ tailwind.config = {
           </div>
         </article>
 
-        <article class="grid md:grid-cols-[1.1fr_1fr] gap-6 md:gap-12 items-center">
+        <article id="divine-light" class="scroll-mt-24 grid md:grid-cols-[1.1fr_1fr] gap-6 md:gap-12 items-center">
           <div class="md:order-2">
             <a href="https://divinelighthealing-lifecoach.com" class="lift pop block rounded-2xl border border-rule overflow-hidden aspect-[16/10]">
               <img src="divinelight-full.jpg" alt="The full Divine Light home page: hero, coaching package, client quote, services and guided meditations" class="scroll-shot w-full h-full object-cover">
@@ -223,7 +224,7 @@ tailwind.config = {
           </div>
         </article>
 
-        <article class="grid md:grid-cols-[1fr_1.1fr] gap-6 md:gap-12 items-center">
+        <article id="wayfinder" class="scroll-mt-24 grid md:grid-cols-[1fr_1.1fr] gap-6 md:gap-12 items-center">
           <div class="lift pop-c block rounded-2xl border border-rule overflow-hidden aspect-[16/10] bg-white">
             <img src="wayfinder-crm-full.jpg" alt="Wayfinder's CRM: 73 prospects sorted by category, a ranked who-to-call-next list, a goal tracker and filters. Contact details are blurred." class="scroll-shot w-full h-full object-cover" loading="lazy">
           </div>
@@ -235,6 +236,24 @@ tailwind.config = {
           </div>
         </article>
 
+      </div>
+    </section>
+
+    <!-- Work with us: client-facing -->
+    <section id="work-with-us" class="py-20 sm:py-28 border-t border-rule grid lg:grid-cols-[320px_1fr] gap-10 lg:gap-16" aria-labelledby="wwu-h">
+      <div class="lg:sticky lg:top-28 self-start">
+        <h2 id="wwu-h" class="font-serif text-4xl sm:text-5xl leading-[1.05]">Work with us</h2>
+      </div>
+      <div class="max-w-memo">
+        <p class="font-serif text-ink text-3xl sm:text-[2.4rem] leading-[1.2]">You know your business. We know how to make technology work for it.</p>
+        <div class="mt-7 space-y-6 text-[1.15rem] leading-[1.8] text-muted">
+          <p>From getting your business online to building intelligent systems that simplify your day-to-day, we help turn technology into something practical, approachable, and genuinely useful.</p>
+          <p>Every business is different. We start by understanding how yours works, identifying where technology can make a meaningful difference, and building solutions around your actual needs.</p>
+        </div>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href="/work-with-us#inquire" class="inline-flex items-center rounded-full bg-ink text-white px-6 py-3 font-medium hover:bg-[#F0605D] hover:text-ink transition-colors">Book an introductory call</a>
+          <a href="/work-with-us#services" class="inline-flex items-center rounded-full border border-ink/25 px-6 py-3 font-medium hover:border-ink transition-colors">Explore our services</a>
+        </div>
       </div>
     </section>
 
@@ -348,7 +367,7 @@ tailwind.config = {
     </section>
 
     <!-- Workshop + giving back -->
-    <section class="pb-20 sm:pb-28" aria-labelledby="day-h">
+    <section id="workshop" class="pb-20 sm:pb-28 scroll-mt-24" aria-labelledby="day-h">
       <figure class="rounded-3xl border border-rule px-5 py-8 sm:px-12 sm:py-12">
           <svg viewBox="-2 0 364 170" role="img" aria-labelledby="brain-t" class="w-full max-w-[700px] h-auto mx-auto">
             <title id="brain-t">Prices, policies, how-tos and customer voice flow into one Company Brain, which ChatGPT and the team can use</title>
